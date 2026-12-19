@@ -2,6 +2,19 @@
 
 这里按作品归档动画源码、分镜、实拍分析和制作流程。成片和可直接剪辑的工程都放在对应版本的 **[Releases → Assets](https://github.com/Tiontec/remotion/releases)**。
 
+## 02　澄影 · 丝滑变焦 ｜ Letting Go + 溯
+
+<a href="https://github.com/Tiontec/remotion/releases/tag/dance-v2.0.0"><img src="projects/Dance-02/notes/cover.jpg" width="315" alt="澄影相机镜头图标合拢特写"></a>
+
+**[一次下载成片和工程](https://github.com/Tiontec/remotion/releases/download/dance-v2.0.0/Dance-complete.zip)**　·　[音乐版 MP4](https://github.com/Tiontec/remotion/releases/download/dance-v2.0.0/Dance-Music.mp4)　·　[中文讲解版 MP4](https://github.com/Tiontec/remotion/releases/download/dance-v2.0.0/Dance-Mandarin.mp4)　·　[音乐版 MOV](https://github.com/Tiontec/remotion/releases/download/dance-v2.0.0/Dance-Music.mov)
+
+31.42 秒，1080 × 1440，60 fps。新剪辑把点按和转盘的录屏放慢四倍，再用原速模拟对照画面和刻度。片尾使用新版澄影截图，变焦条从屏幕上浮起，镜圈和镜心分层合拢。
+
+- [完整剪辑工程 ZIP](https://github.com/Tiontec/remotion/releases/download/dance-v2.0.0/Dance-Edit.zip) 内含两条 OTIO 时间线、预渲染画面、源代码和声音分轨。[轻量源码 ZIP](https://github.com/Tiontec/remotion/releases/download/dance-v2.0.0/Dance-Code.zip) 适合重新渲染。
+- [声音分轨](https://github.com/Tiontec/remotion/releases/download/dance-v2.0.0/Dance-stems.zip) · [简体中文字幕](https://github.com/Tiontec/remotion/releases/download/dance-v2.0.0/Dance.srt) · [分镜图](https://github.com/Tiontec/remotion/releases/download/dance-v2.0.0/Dance-board.jpg) · [校验清单](https://github.com/Tiontec/remotion/releases/download/dance-v2.0.0/SHA256SUMS.txt)
+- [项目源码](projects/Dance-02/) · [重建说明](projects/Dance-02/WORKFLOW.md) · [动效设计](projects/Dance-02/notes/motion.md) · [测量依据](projects/Dance-02/notes/evidence.md)
+- 配乐使用项目提供的《Letting Go + 溯》，讲解版配有合成旁白和可选字幕。转载或再发行时请单独确认音视频素材授权。
+
 ## 01　澄影 · 丝滑变焦
 
 <a href="https://github.com/Tiontec/remotion/releases/tag/dance-v1.0.0"><img src="projects/Dance/notes/cover.jpg" width="315" alt="澄影丝滑变焦，暗紫色三摄机身和黄色焦距刻度"></a>

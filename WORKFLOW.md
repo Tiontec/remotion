@@ -2,6 +2,8 @@
 
 按 `projects/<作品名>/` 分开管理作品。第一支影片位于 `projects/Dance/`。使用完整工程包时，以下工程内命令从解压后的 `Dance/` 目录运行。
 
+第二剪位于 [projects/Dance-02](projects/Dance-02/)，请按该目录的 [工作流](projects/Dance-02/WORKFLOW.md) 重建音乐版和讲解版。在 Actions 里选择 **Render Dance 02**。下列第一期命令和旧版下载保持可用。
+
 ## 开工与制作
 
 1. 先看对应工程的 README、WORKFLOW、notes/cues.md 和 notes/evidence.md。核对现有版本、音源、素材范围、画幅、帧率和输出要求。后续作品另建目录，保留原工程和历史 Release。
