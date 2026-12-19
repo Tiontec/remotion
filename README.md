@@ -1,0 +1,26 @@
+# Tiontec · 视频工程库
+
+这里按作品归档动画源码、分镜、实拍分析和制作流程。成片和可直接剪辑的工程都放在对应版本的 **[Releases → Assets](https://github.com/Tiontec/remotion/releases)**。
+
+## 01　澄影 · 丝滑变焦
+
+<a href="https://github.com/Tiontec/remotion/releases/tag/dance-v1.0.0"><img src="projects/Dance/notes/cover.jpg" width="315" alt="澄影丝滑变焦，暗紫色三摄机身和黄色焦距刻度"></a>
+
+**[一次下载全部文件](https://github.com/Tiontec/remotion/releases/download/dance-v1.0.0/Dance-complete.zip)**　·　[播放版 MP4](https://github.com/Tiontec/remotion/releases/download/dance-v1.0.0/Dance.mp4)　·　[剪辑版 MOV](https://github.com/Tiontec/remotion/releases/download/dance-v1.0.0/Dance.mov)　·　[完整工程 ZIP](https://github.com/Tiontec/remotion/releases/download/dance-v1.0.0/Dance-source.zip)
+
+点按 3× 时，为什么数字先变，画面随后才追上？这支 41.70 秒的竖屏短片用 iPhone 14 Pro 录屏、相机成片和热气球取景模拟，拆解澄影的点按阻尼、滑动跟随及中途反向。片尾呈现 Swift 和 Kotlin 在五种刷新率下的 6,884 组模拟采样。
+
+|文件|用途|
+|---|---|
+|[Dance.mp4](https://github.com/Tiontec/remotion/releases/download/dance-v1.0.0/Dance.mp4) · [Dance.mov](https://github.com/Tiontec/remotion/releases/download/dance-v1.0.0/Dance.mov)|1080 × 1440，60 fps。画面相同，音频分别为 AAC 和未压缩 PCM|
+|[Dance-source.zip](https://github.com/Tiontec/remotion/releases/download/dance-v1.0.0/Dance-source.zip)|源代码、素材、字体、OTIO 剪辑时间线、独立音轨、工作流和检查报告|
+|[Dance-stems.zip](https://github.com/Tiontec/remotion/releases/download/dance-v1.0.0/Dance-stems.zip) · [Dance.srt](https://github.com/Tiontec/remotion/releases/download/dance-v1.0.0/Dance.srt)|分轨 WAV、混音和独立中文字幕|
+|[分析 PDF](projects/Dance/notes/measurements.pdf) · [分镜表](projects/Dance/notes/cues.md) · [成片缩略图](https://github.com/Tiontec/remotion/releases/download/dance-v1.0.0/Dance-board.jpg)|查看测量依据、转场安排和代表画面|
+
+手机上看成片直接下载 MP4。要修改剪辑，解压 **Dance-source.zip** 后打开 `Dance/build/Dance.otio`。GitHub 自动生成的 Source code 压缩包只包含 Git 跟踪的文件。完整工程包另含预渲染画面和分轨，能直接打开时间线。
+
+### 制作与复用
+
+- [制作工作流](WORKFLOW.md) · [作品源码](projects/Dance/) · [按步骤重建](projects/Dance/README.md) · [资料出处](projects/Dance/notes/evidence.md)
+- 动画由 Python、Skia、OpenGL 和 FFmpeg 生成，使用 [vibe-motion/dance](https://github.com/vibe-motion/dance) 的分镜与节拍方法。
+- 音乐为 DR MØB & Chris Linton — Fearless Funk (Slowed)，NCS。片中为中文合成解说。音乐、字体及其他素材的权利归各自权利人，转载前请核对授权和署名。

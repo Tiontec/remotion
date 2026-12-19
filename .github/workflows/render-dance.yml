@@ -1,0 +1,43 @@
+name: Render Dance
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: projects/Dance
+    env:
+      LIBGL_ALWAYS_SOFTWARE: "1"
+      EGL_PLATFORM: surfaceless
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 安装渲染和剪辑依赖
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libegl1 libegl-mesa0 libgl1-mesa-dri libfontconfig1
+          python3 -m pip install -r requirements.txt opentimelineio==0.18.1
+      - name: 重建成片和时间线并校验
+        run: bash tools/build.sh
+      - name: 生成下载包
+        run: |
+          python3 tools/package.py
+          cd build/release
+          sha256sum -c SHA256SUMS.txt
+      - name: 保存待验收的成片和工程
+        uses: actions/upload-artifact@v4
+        with:
+          name: Dance-${{ github.run_number }}
+          path: projects/Dance/build/release/
+          if-no-files-found: error
+          compression-level: 0

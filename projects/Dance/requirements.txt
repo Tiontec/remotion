@@ -1,0 +1,6 @@
+numpy==2.3.5
+Pillow==13.0.0
+scipy==1.17.0
+skia-python==144.1
+moderngl==5.13.0
+glcontext==3.3.0
