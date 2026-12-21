@@ -2,6 +2,29 @@
 
 这里按作品归档动画源码、分镜、实拍分析和制作流程。成片和可直接剪辑的工程都放在对应版本的 **[Releases → Assets](https://github.com/Tiontec/remotion/releases)**。
 
+## 作品索引
+
+按期号从新到旧排列。点作品名打开当期发布页，点 **MP4** 看成片，点 **工程** 取可编辑文件。
+
+|期号|分类与作品|时长|快速下载|
+|---|---|---:|---|
+|03|产品介绍 · [澄影 iOS 与 Android 双端](https://github.com/Tiontec/remotion/releases/tag/dance-v3.0.0)|01:20|[MP4](https://github.com/Tiontec/remotion/releases/download/dance-v3.0.0/Lucida-Dance.mp4) · [工程](https://github.com/Tiontec/remotion/releases/download/dance-v3.0.0/Lucida-Dance-Source.zip)|
+|02|动效演示 · [丝滑变焦第二剪](https://github.com/Tiontec/remotion/releases/tag/dance-v2.0.0)|00:31|[MP4](https://github.com/Tiontec/remotion/releases/download/dance-v2.0.0/Dance-Music.mp4) · [工程](https://github.com/Tiontec/remotion/releases/download/dance-v2.0.0/Dance-Edit.zip)|
+|01|技术讲解 · [丝滑变焦原理](https://github.com/Tiontec/remotion/releases/tag/dance-v1.0.0)|00:42|[MP4](https://github.com/Tiontec/remotion/releases/download/dance-v1.0.0/Dance.mp4) · [工程](https://github.com/Tiontec/remotion/releases/download/dance-v1.0.0/Dance-source.zip)|
+
+## 03　澄影相机｜iOS 与 Android 双端产品介绍
+
+<a href="https://github.com/Tiontec/remotion/releases/tag/dance-v3.0.0"><img src="projects/Dance-03/notes/cover.jpg" width="315" alt="澄影相机的 iOS 与 Android 取景器并排展示湖景与街景"></a>
+
+**[一键下载全部文件](https://github.com/Tiontec/remotion/releases/download/dance-v3.0.0/Lucida-complete.zip)**　·　[中文讲解 MP4](https://github.com/Tiontec/remotion/releases/download/dance-v3.0.0/Lucida-Dance.mp4)　·　[无旁白 MP4](https://github.com/Tiontec/remotion/releases/download/dance-v3.0.0/Lucida-Music.mp4)　·　[剪辑版 MOV](https://github.com/Tiontec/remotion/releases/download/dance-v3.0.0/Lucida-Dance.mov)
+
+80 秒，1080 × 1440，3∶4 竖屏，60 fps。原创配乐与 20 段普通话合成解说。从湖边的小屋开始，轻点 3× 推近，再沿转盘拉远。跟着镜头拍全景，穿过照片回到年、月和全部图库，最后为同一张湖景去除杂物、加上水印。
+
+- **[完整剪辑工程](https://github.com/Tiontec/remotion/releases/download/dance-v3.0.0/Lucida-Dance-Source.zip)** 含可直接打开的 OTIO 时间线、画面、分轨和源码。解压后打开 `Lucida-Dance/build/Dance.otio`。
+- **[轻量源码](https://github.com/Tiontec/remotion/releases/download/dance-v3.0.0/Lucida-Dance-Lite.zip)** 保留全部动画代码、字体、照片和分句配音。适合手机先下载，稍后在电脑重建。
+- [声音分轨](https://github.com/Tiontec/remotion/releases/download/dance-v3.0.0/Lucida-stems.zip) · [中文字幕](https://github.com/Tiontec/remotion/releases/download/dance-v3.0.0/Lucida.srt) · [封面](https://github.com/Tiontec/remotion/releases/download/dance-v3.0.0/Lucida-Cover.jpg) · [分镜总览](https://github.com/Tiontec/remotion/releases/download/dance-v3.0.0/Lucida-Board.jpg)
+- [发布页与全部资产](https://github.com/Tiontec/remotion/releases/tag/dance-v3.0.0) · [浏览源码](projects/Dance-03/) · [制作工作流](projects/Dance-03/WORKFLOW.md) · [节拍与分镜](projects/Dance-03/notes/cues.md) · [素材出处](projects/Dance-03/notes/references.md)
+
 ## 02　澄影 · 丝滑变焦 ｜ Letting Go + 溯
 
 <a href="https://github.com/Tiontec/remotion/releases/tag/dance-v2.0.0"><img src="projects/Dance-02/notes/cover.jpg" width="315" alt="澄影相机镜头图标合拢特写"></a>

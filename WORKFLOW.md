@@ -4,6 +4,8 @@
 
 第二剪位于 [projects/Dance-02](projects/Dance-02/)，请按该目录的 [工作流](projects/Dance-02/WORKFLOW.md) 重建音乐版和讲解版。在 Actions 里选择 **Render Dance 02**。下列第一期命令和旧版下载保持可用。
 
+第三期 [澄影双端产品介绍](projects/Dance-03/) 使用原创配乐和 20 句独立旁白。按 [第三期工作流](projects/Dance-03/WORKFLOW.md) 重建，下载请查看 [第三期发布页](https://github.com/Tiontec/remotion/releases/tag/dance-v3.0.0)。以下具体构建命令用于第一期。
+
 ## 开工与制作
 
 1. 先看对应工程的 README、WORKFLOW、notes/cues.md 和 notes/evidence.md。核对现有版本、音源、素材范围、画幅、帧率和输出要求。后续作品另建目录，保留原工程和历史 Release。
