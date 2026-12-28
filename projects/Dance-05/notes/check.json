@@ -1,0 +1,20 @@
+{
+  "video": "h264",
+  "dimensions": [
+    1080,
+    1440
+  ],
+  "fps": "60/1",
+  "video_seconds": 60.4,
+  "audio_seconds": 60.4,
+  "audio": "aac",
+  "channels": 2,
+  "frames": 3624,
+  "chapters": 12,
+  "darkest": 18.85,
+  "brightest": 241.21,
+  "largest_frame_delta": 17.1,
+  "largest_delta_index": 2003,
+  "possible_single_frame_flashes": [],
+  "black_or_white_frames": 0
+}

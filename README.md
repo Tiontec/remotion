@@ -8,10 +8,23 @@
 
 |期号|分类与作品|时长|快速下载|
 |---|---|---:|---|
+|05|宣传片 · [澄影 APP 第二期《光的去向》](https://github.com/Tiontec/remotion/releases/tag/lucida-promo-02)|01:00.4|[MP4](https://github.com/Tiontec/remotion/releases/download/lucida-promo-02/Lucida-02.mp4) · [工程](https://github.com/Tiontec/remotion/releases/download/lucida-promo-02/Lucida-02-Source.zip)|
 |04|宣传片 · [澄影 APP 第一期](https://github.com/Tiontec/remotion/releases/tag/%E6%BE%84%E5%BD%B1APP%E7%9A%84%E5%AE%A3%E4%BC%A0%E8%A7%86%E9%A2%91%E7%AC%AC%E4%B8%80%E6%9C%9F)|01:10.5|[MP4](https://github.com/Tiontec/remotion/releases/download/%E6%BE%84%E5%BD%B1APP%E7%9A%84%E5%AE%A3%E4%BC%A0%E8%A7%86%E9%A2%91%E7%AC%AC%E4%B8%80%E6%9C%9F/Lucida-01.mp4) · [工程](https://github.com/Tiontec/remotion/releases/download/%E6%BE%84%E5%BD%B1APP%E7%9A%84%E5%AE%A3%E4%BC%A0%E8%A7%86%E9%A2%91%E7%AC%AC%E4%B8%80%E6%9C%9F/Lucida-01-Source.zip)|
 |03|产品介绍 · [澄影 iOS 与 Android 双端](https://github.com/Tiontec/remotion/releases/tag/dance-v3.0.0)|01:20|[MP4](https://github.com/Tiontec/remotion/releases/download/dance-v3.0.0/Lucida-Dance.mp4) · [工程](https://github.com/Tiontec/remotion/releases/download/dance-v3.0.0/Lucida-Dance-Source.zip)|
 |02|动效演示 · [丝滑变焦第二剪](https://github.com/Tiontec/remotion/releases/tag/dance-v2.0.0)|00:31|[MP4](https://github.com/Tiontec/remotion/releases/download/dance-v2.0.0/Dance-Music.mp4) · [工程](https://github.com/Tiontec/remotion/releases/download/dance-v2.0.0/Dance-Edit.zip)|
 |01|技术讲解 · [丝滑变焦原理](https://github.com/Tiontec/remotion/releases/tag/dance-v1.0.0)|00:42|[MP4](https://github.com/Tiontec/remotion/releases/download/dance-v1.0.0/Dance.mp4) · [工程](https://github.com/Tiontec/remotion/releases/download/dance-v1.0.0/Dance-source.zip)|
+
+## 05　澄影 APP 宣传片第二期《光的去向》
+
+<a href="https://github.com/Tiontec/remotion/releases/tag/lucida-promo-02"><img src="projects/Dance-05/notes/Cover.jpg" width="315" alt="澄影相机《光的去向》，树隙里的太阳和白色取景圆环"></a>
+
+**[一键下载全部成片与工程](https://github.com/Tiontec/remotion/releases/download/lucida-promo-02/Lucida-02-Complete.zip)**　·　[手机观看](https://github.com/Tiontec/remotion/releases/download/lucida-promo-02/Lucida-02-Mobile.mp4)　·　[高清 MP4](https://github.com/Tiontec/remotion/releases/download/lucida-promo-02/Lucida-02.mp4)　·　[剪辑 MOV](https://github.com/Tiontec/remotion/releases/download/lucida-promo-02/Lucida-02.mov)
+
+从树隙的光到夜空的月亮。六张新实拍、双摄与实况样片、四段 iOS 操作录屏，串起非线性变焦、全景环视和相册回看。片尾展示 iOS 与 Android 双端界面。60.4 秒，3∶4 竖屏，60 fps。
+
+- [可编辑工程 ZIP](https://github.com/Tiontec/remotion/releases/download/lucida-promo-02/Lucida-02-Source.zip) · [浏览源码](projects/Dance-05/) · [工作流](projects/Dance-05/WORKFLOW.md) · [素材记录](projects/Dance-05/notes/assets.md)
+- [OTIO 时间线](https://github.com/Tiontec/remotion/releases/download/lucida-promo-02/Lucida-02.otio) 与 [MOV](https://github.com/Tiontec/remotion/releases/download/lucida-promo-02/Lucida-02.mov) 放在同一目录即可按 12 个章节改剪。
+- [封面](https://github.com/Tiontec/remotion/releases/download/lucida-promo-02/Lucida-02-Cover.jpg) · [分镜](https://github.com/Tiontec/remotion/releases/download/lucida-promo-02/Lucida-02-Storyboard.jpg) · [字幕](https://github.com/Tiontec/remotion/releases/download/lucida-promo-02/Lucida.srt) · [全部附件](https://github.com/Tiontec/remotion/releases/tag/lucida-promo-02)
 
 ## 04　澄影 APP 宣传视频第一期
 
