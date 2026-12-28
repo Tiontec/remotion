@@ -6,6 +6,8 @@
 
 第三期 [澄影双端产品介绍](projects/Dance-03/) 使用原创配乐和 20 句独立旁白。按 [第三期工作流](projects/Dance-03/WORKFLOW.md) 重建，下载请查看 [第三期发布页](https://github.com/Tiontec/remotion/releases/tag/dance-v3.0.0)。以下具体构建命令用于第一期。
 
+第 04 号作品为 [澄影 APP 宣传视频第一期](projects/Dance-04/)。[第一期发布页](https://github.com/Tiontec/remotion/releases/tag/%E6%BE%84%E5%BD%B1APP%E7%9A%84%E5%AE%A3%E4%BC%A0%E8%A7%86%E9%A2%91%E7%AC%AC%E4%B8%80%E6%9C%9F) 保留投稿时使用的中文标签。详见 [工程重建与剪辑流程](projects/Dance-04/WORKFLOW.md)。
+
 ## 开工与制作
 
 1. 先看对应工程的 README、WORKFLOW、notes/cues.md 和 notes/evidence.md。核对现有版本、音源、素材范围、画幅、帧率和输出要求。后续作品另建目录，保留原工程和历史 Release。
