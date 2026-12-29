@@ -2,6 +2,8 @@
 
 这里按作品归档动画源码、分镜、实拍分析和制作流程。成片和可直接剪辑的工程都放在对应版本的 **[Releases → Assets](https://github.com/Tiontec/remotion/releases)**。
 
+**[按期查看海报与原图](posters/)**
+
 ## 作品索引
 
 05、04 为两期宣传片，03A 和 03B 为双端产品介绍的两个声音版本。01、02 为变焦专题。点击下方封面或分镜图可查看原图。
@@ -17,6 +19,8 @@
 
 ## 05　澄影 APP 宣传片第二期《光的去向》
 
+[海报 05](https://github.com/Tiontec/remotion/releases/tag/lucida-posters-05) · [封面原图](https://github.com/Tiontec/remotion/releases/download/lucida-posters-05/Lucida-05-Cover.jpg) · [商业定稿](https://github.com/Tiontec/remotion/releases/download/lucida-posters-05/Lucida-02-Douyin.png)
+
 [浏览 21 张海报](projects/Dance-05/posters/) · **[海报全量包](https://github.com/Tiontec/remotion/releases/download/lucida-promo-02/Lucida-02-Posters-All.zip) · [21 张手机图片](https://github.com/Tiontec/remotion/releases/download/lucida-promo-02/Lucida-02-Posters-Phone.zip) · [定稿 PNG](https://github.com/Tiontec/remotion/releases/download/lucida-promo-02/Lucida-02-Douyin.png)**
 
 <p><a href="https://raw.githubusercontent.com/Tiontec/remotion/643e744d5eaf0ea09f9fe4c23f4ff88fe888a67a/gallery/05-cover.jpg"><img src="https://raw.githubusercontent.com/Tiontec/remotion/643e744d5eaf0ea09f9fe4c23f4ff88fe888a67a/gallery/05-cover.jpg" width="48%" alt="第 05 号作品封面"></a>　<a href="https://raw.githubusercontent.com/Tiontec/remotion/643e744d5eaf0ea09f9fe4c23f4ff88fe888a67a/gallery/05-board.jpg"><img src="https://raw.githubusercontent.com/Tiontec/remotion/643e744d5eaf0ea09f9fe4c23f4ff88fe888a67a/gallery/05-board.jpg" width="41%" alt="第 05 号作品分镜图"></a></p>
@@ -31,6 +35,8 @@
 
 ## 04　澄影 APP 宣传视频第一期
 
+[海报 04](https://github.com/Tiontec/remotion/releases/tag/lucida-posters-04) · [封面原图](https://github.com/Tiontec/remotion/releases/download/lucida-posters-04/Lucida-04-Cover.jpg)
+
 <p><a href="https://raw.githubusercontent.com/Tiontec/remotion/643e744d5eaf0ea09f9fe4c23f4ff88fe888a67a/gallery/04-cover.jpg"><img src="https://raw.githubusercontent.com/Tiontec/remotion/643e744d5eaf0ea09f9fe4c23f4ff88fe888a67a/gallery/04-cover.jpg" width="48%" alt="第 04 号作品封面"></a>　<a href="https://raw.githubusercontent.com/Tiontec/remotion/643e744d5eaf0ea09f9fe4c23f4ff88fe888a67a/gallery/04-board.jpg"><img src="https://raw.githubusercontent.com/Tiontec/remotion/643e744d5eaf0ea09f9fe4c23f4ff88fe888a67a/gallery/04-board.jpg" width="41%" alt="第 04 号作品分镜图"></a></p>
 
 **[一键下载全部成片与工程](https://github.com/Tiontec/remotion/releases/download/%E6%BE%84%E5%BD%B1APP%E7%9A%84%E5%AE%A3%E4%BC%A0%E8%A7%86%E9%A2%91%E7%AC%AC%E4%B8%80%E6%9C%9F/Lucida-01-Complete.zip)**　·　[手机版 MP4](https://github.com/Tiontec/remotion/releases/download/%E6%BE%84%E5%BD%B1APP%E7%9A%84%E5%AE%A3%E4%BC%A0%E8%A7%86%E9%A2%91%E7%AC%AC%E4%B8%80%E6%9C%9F/Lucida-01-Mobile.mp4)　·　[高清 MP4](https://github.com/Tiontec/remotion/releases/download/%E6%BE%84%E5%BD%B1APP%E7%9A%84%E5%AE%A3%E4%BC%A0%E8%A7%86%E9%A2%91%E7%AC%AC%E4%B8%80%E6%9C%9F/Lucida-01.mp4)　·　[剪辑 MOV](https://github.com/Tiontec/remotion/releases/download/%E6%BE%84%E5%BD%B1APP%E7%9A%84%E5%AE%A3%E4%BC%A0%E8%A7%86%E9%A2%91%E7%AC%AC%E4%B8%80%E6%9C%9F/Lucida-01.mov)
@@ -43,6 +49,8 @@
 
 ## 03B　双端产品介绍 · 纯配乐版
 
+[海报 03B](https://github.com/Tiontec/remotion/releases/tag/lucida-posters-03b) · [封面原图](https://github.com/Tiontec/remotion/releases/download/lucida-posters-03b/Lucida-03B-Cover.jpg)
+
 <p><a href="https://raw.githubusercontent.com/Tiontec/remotion/643e744d5eaf0ea09f9fe4c23f4ff88fe888a67a/gallery/03-cover.jpg"><img src="https://raw.githubusercontent.com/Tiontec/remotion/643e744d5eaf0ea09f9fe4c23f4ff88fe888a67a/gallery/03-cover.jpg" width="48%" alt="第 03 号作品封面"></a>　<a href="https://raw.githubusercontent.com/Tiontec/remotion/643e744d5eaf0ea09f9fe4c23f4ff88fe888a67a/gallery/03-board.jpg"><img src="https://raw.githubusercontent.com/Tiontec/remotion/643e744d5eaf0ea09f9fe4c23f4ff88fe888a67a/gallery/03-board.jpg" width="41%" alt="第 03 号作品分镜图"></a></p>
 
 [独立发行页](https://github.com/Tiontec/remotion/releases/tag/dance-v3-music) · [无旁白 MP4](https://github.com/Tiontec/remotion/releases/download/dance-v3-music/Lucida-Music.mp4) · [独立剪辑工程](https://github.com/Tiontec/remotion/releases/download/dance-v3-music/Lucida-Music-Project.zip) · [剪辑说明](gallery/03B.md)
@@ -50,6 +58,8 @@
 80 秒，保留音乐、音效和屏幕文字。解压后打开 Lucida-Music.otio，画面与声音按 20 个镜头分轨。
 
 ## 03A　双端产品介绍 · 中文讲解版
+
+[海报 03A](https://github.com/Tiontec/remotion/releases/tag/lucida-posters-03a) · [封面原图](https://github.com/Tiontec/remotion/releases/download/lucida-posters-03a/Lucida-03A-Cover.jpg)
 
 <p><a href="https://raw.githubusercontent.com/Tiontec/remotion/643e744d5eaf0ea09f9fe4c23f4ff88fe888a67a/gallery/03-cover.jpg"><img src="https://raw.githubusercontent.com/Tiontec/remotion/643e744d5eaf0ea09f9fe4c23f4ff88fe888a67a/gallery/03-cover.jpg" width="48%" alt="第 03 号作品封面"></a>　<a href="https://raw.githubusercontent.com/Tiontec/remotion/643e744d5eaf0ea09f9fe4c23f4ff88fe888a67a/gallery/03-board.jpg"><img src="https://raw.githubusercontent.com/Tiontec/remotion/643e744d5eaf0ea09f9fe4c23f4ff88fe888a67a/gallery/03-board.jpg" width="41%" alt="第 03 号作品分镜图"></a></p>
 
@@ -64,6 +74,8 @@
 
 ## 02　澄影 · 丝滑变焦 ｜ Letting Go + 溯
 
+[海报 02](https://github.com/Tiontec/remotion/releases/tag/lucida-posters-02) · [封面原图](https://github.com/Tiontec/remotion/releases/download/lucida-posters-02/Lucida-02-Cover.jpg)
+
 <p><a href="https://raw.githubusercontent.com/Tiontec/remotion/643e744d5eaf0ea09f9fe4c23f4ff88fe888a67a/gallery/02-cover.jpg"><img src="https://raw.githubusercontent.com/Tiontec/remotion/643e744d5eaf0ea09f9fe4c23f4ff88fe888a67a/gallery/02-cover.jpg" width="48%" alt="第 02 号作品封面"></a>　<a href="https://raw.githubusercontent.com/Tiontec/remotion/643e744d5eaf0ea09f9fe4c23f4ff88fe888a67a/gallery/02-board.jpg"><img src="https://raw.githubusercontent.com/Tiontec/remotion/643e744d5eaf0ea09f9fe4c23f4ff88fe888a67a/gallery/02-board.jpg" width="41%" alt="第 02 号作品分镜图"></a></p>
 
 **[一次下载成片和工程](https://github.com/Tiontec/remotion/releases/download/dance-v2.0.0/Dance-complete.zip)**　·　[音乐版 MP4](https://github.com/Tiontec/remotion/releases/download/dance-v2.0.0/Dance-Music.mp4)　·　[中文讲解版 MP4](https://github.com/Tiontec/remotion/releases/download/dance-v2.0.0/Dance-Mandarin.mp4)　·　[音乐版 MOV](https://github.com/Tiontec/remotion/releases/download/dance-v2.0.0/Dance-Music.mov)
@@ -76,6 +88,8 @@
 - 配乐使用项目提供的《Letting Go + 溯》，讲解版配有合成旁白和可选字幕。转载或再发行时请单独确认音视频素材授权。
 
 ## 01　澄影 · 丝滑变焦
+
+[海报 01](https://github.com/Tiontec/remotion/releases/tag/lucida-posters-01) · [封面原图](https://github.com/Tiontec/remotion/releases/download/lucida-posters-01/Lucida-01-Cover.jpg)
 
 <p><a href="https://raw.githubusercontent.com/Tiontec/remotion/643e744d5eaf0ea09f9fe4c23f4ff88fe888a67a/gallery/01-cover.jpg"><img src="https://raw.githubusercontent.com/Tiontec/remotion/643e744d5eaf0ea09f9fe4c23f4ff88fe888a67a/gallery/01-cover.jpg" width="48%" alt="第 01 号作品封面"></a>　<a href="https://raw.githubusercontent.com/Tiontec/remotion/643e744d5eaf0ea09f9fe4c23f4ff88fe888a67a/gallery/01-board.jpg"><img src="https://raw.githubusercontent.com/Tiontec/remotion/643e744d5eaf0ea09f9fe4c23f4ff88fe888a67a/gallery/01-board.jpg" width="41%" alt="第 01 号作品分镜图"></a></p>
 
