@@ -16,6 +16,8 @@
 
 ## 05　澄影 APP 宣传片第二期《光的去向》
 
+[浏览 21 张海报](projects/Dance-05/posters/) · **[海报全量包](https://github.com/Tiontec/remotion/releases/download/lucida-promo-02/Lucida-02-Posters-All.zip) · [21 张手机图片](https://github.com/Tiontec/remotion/releases/download/lucida-promo-02/Lucida-02-Posters-Phone.zip) · [定稿 PNG](https://github.com/Tiontec/remotion/releases/download/lucida-promo-02/Lucida-02-Douyin.png)**
+
 <a href="https://github.com/Tiontec/remotion/releases/tag/lucida-promo-02"><img src="projects/Dance-05/notes/Cover.jpg" width="315" alt="澄影相机《光的去向》，树隙里的太阳和白色取景圆环"></a>
 
 **[一键下载全部成片与工程](https://github.com/Tiontec/remotion/releases/download/lucida-promo-02/Lucida-02-Complete.zip)**　·　[手机观看](https://github.com/Tiontec/remotion/releases/download/lucida-promo-02/Lucida-02-Mobile.mp4)　·　[高清 MP4](https://github.com/Tiontec/remotion/releases/download/lucida-promo-02/Lucida-02.mp4)　·　[剪辑 MOV](https://github.com/Tiontec/remotion/releases/download/lucida-promo-02/Lucida-02.mov)
