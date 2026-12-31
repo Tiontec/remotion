@@ -424,6 +424,8 @@ def ending(d,t):
         d.dot(540,959,11,red,m)
         d.txt('iOS   /   Android',540,1044+35*(1-m),39,navy,'d',m,space=1)
         d.txt('雾峥奕 开发   ·   双端开源',540,1135+36*(1-m),42,navy,'b',m,space=2)
-        d.txt('github.com/Tiontec',540,1271+42*(1-m),55,blue,'d',m,space=.9)
+        d.txt('github.com/Tiontec',540,1233+42*(1-m),48,blue,'d',m,space=.9)
+        d.txt('官网',365,1320+42*(1-m),40,navy,'b',m,space=2)
+        d.txt('tsp.furryhk.cn',600,1320+42*(1-m),48,blue,'d',m,space=.9)
         if b>0:
             for x in (76,1004):plus(d,x,1350,13,blue,b)

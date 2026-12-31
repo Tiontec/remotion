@@ -1,0 +1,30 @@
+name: Update end credits of Lucida 02
+on:
+  push:
+    branches: [delivery/official-site-02]
+permissions:
+  contents: write
+jobs:
+  replace:
+    if: github.repository == 'Tiontec/remotion' && github.actor == 'Tiontec'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            site02
+            projects/Dance-05
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir old new
+          gh release download lucida-promo-02 -D old -p Lucida-02-Complete.zip -p Lucida-02-Source.zip -p SHA256SUMS.txt
+          cat site02/hd* > new/Lucida-02.mp4
+          cp site02/Lucida-02-Mobile.mp4 new/
+          cp projects/Dance-05/notes/Storyboard.jpg new/Lucida-02-Storyboard.jpg
+          cat site02/mov.header > new/Lucida-02.mov
+          tail -c +99906 new/Lucida-02.mp4 >> new/Lucida-02.mov
+          (cd new; sha256sum -c ../site02/verify)
+          python3 site02/update.py
